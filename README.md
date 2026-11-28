@@ -1,4 +1,4 @@
-# Лабрраторная работа 1
+# Лабораторная работа 1
 
 ## Суть задачи: 
 > Даны два отсортированных массива timestamp, необходимо сделать наиболее меньший по суммарному расстоянию мэтчинг
@@ -10,7 +10,7 @@
 
 ## Команды запуска построения тестов и графиков
 ``` python
-pip install requirements.txt #из зависимостей: numba, numpy, pytest и matplotlib
+pip install -r requirements.txt #из зависимостей: numba, numpy, pytest и matplotlib
 pytest -v tests.py #запустить тесты
 python visualze.py #построить графики
 ```
